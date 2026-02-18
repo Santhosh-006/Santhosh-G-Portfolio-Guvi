@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Santhosh G</title>
+    <!-- fonts & icons (minimal, clean) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="shape"></div>
+
+    <!-- ========== STICKY NAVBAR ========== -->
+    <nav>
+      <div class="logo">Santhosh<span>.</span></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#resume" class="nav-link">Resume</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <main>
+      <!-- ========== HERO ========== -->
+      <section id="home" class="hero">
+        <div class="container">
+          <div class="hero-grid">
+            <!-- Left column: text content -->
+            <div class="hero-content">
+              <h1>Hi, I am <span class="highlight">Santhosh G</span></h1>
+              <div class="typed" id="typed"></div>
+              <p>
+                A pre‑final year <strong>CSE</strong> engineering student &
+                aspiring full stack developer. I build efficient, human‑centered
+                applications with modern tools.
+              </p>
+              <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+              </div>
+            </div>
+            <!-- Right column: image -->
+            <div class="hero-image">
+              <img
+                src="./image.jpeg"
+                alt="Santhosh G"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== ABOUT (2‑COLUMN) ========== -->
+      <section id="about">
+        <div class="container">
+          <h2>About me</h2>
+          <div class="about-grid">
+            <div class="about-text">
+              <p>
+                I’m a pre‑final year computer science student at Government
+                College of Engineering, tirunelveli , deeply passionate about
+                software development and system design. I love the entire
+                process of building products — from a blank screen to a seamless
+                digital experience.
+              </p>
+              <p>
+                Currently focused on mastering the full stack (React, Node, Go,
+                and cloud). I enjoy solving algorithmic problems and
+                contributing to open source. My goal is to work on scalable
+                systems that make a difference.
+              </p>
+              <p>
+                <strong>Career objective:</strong> To join a product‑driven team
+                as a full stack developer, where I can apply my skills and grow
+                into a technical leader.
+              </p>
+            </div>
+            <div class="about-highlight">
+              <li>
+                <i class="fas fa-graduation-cap"></i> Pre‑final year, B.Tech CSE
+              </li>
+              <li><i class="fas fa-code"></i> 1000+ LeetCode problems</li>
+              <li>
+                <i class="fas fa-rocket"></i> Full stack intern @ TechNova
+                (summer 2024)
+              </li>
+              <li>
+                <i class="fas fa-heart"></i> Passion: scalable systems, clean UI
+              </li>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== SKILLS (CREATIVE CARDS) ========== -->
+      <section id="skills">
+        <div class="container">
+          <h2>Technical skills</h2>
+          <div class="skills-grid">
+            <div class="skill-card">
+              <i class="fab fa-react"></i>
+              <h3>Frontend</h3>
+              <p>React, Vue, TS, Tailwind, Framer Motion</p>
+            </div>
+            <div class="skill-card">
+              <i class="fas fa-server"></i>
+              <h3>Backend</h3>
+              <p>Node.js, Express, Go, Python (Flask)</p>
+            </div>
+            <div class="skill-card">
+              <i class="fas fa-terminal"></i>
+              <h3>Languages</h3>
+              <p>JavaScript/TypeScript, Python, Java, C++</p>
+            </div>
+            <div class="skill-card">
+              <i class="fas fa-database"></i>
+              <h3>Database</h3>
+              <p>PostgreSQL, MongoDB, Redis, Prisma</p>
+            </div>
+            <div class="skill-card">
+              <i class="fas fa-tools"></i>
+              <h3>Tools & DevOps</h3>
+              <p>Git, Docker, AWS (basics), Figma, Postman</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== PROJECTS ========== -->
+      <section id="projects">
+        <div class="container">
+          <h2>Projects</h2>
+          <div class="projects-grid">
+            <div class="project-card">
+              <h3>collabNote</h3>
+              <p>
+                Real‑time markdown editor with live cursors, built with
+                Socket.io, React‑Draft, and MongoDB.
+              </p>
+              <div class="project-tech">
+                <span>React</span><span>Node</span><span>Socket.io</span
+                ><span>MongoDB</span>
+              </div>
+              <div class="project-links">
+                <a href="#"><i class="fab fa-github"></i> Code</a
+                ><a href="#">Live demo</a>
+              </div>
+            </div>
+            <div class="project-card">
+              <h3>devPath API</h3>
+              <p>
+                Learning path generator — REST API with JWT auth, rate limiting,
+                and Swagger docs.
+              </p>
+              <div class="project-tech">
+                <span>Go</span><span>PostgreSQL</span><span>Redis</span
+                ><span>Docker</span>
+              </div>
+              <div class="project-links">
+                <a href="#"><i class="fab fa-github"></i> Code</a
+                ><a href="#">API docs</a>
+              </div>
+            </div>
+            <div class="project-card">
+              <h3>Portfolio 4.0</h3>
+              <p>
+                This very site — glassmorphism, smooth scroll, fully responsive,
+                zero frameworks.
+              </p>
+              <div class="project-tech">
+                <span>HTML/CSS</span><span>JS</span
+                ><span>IntersectionObserver</span>
+              </div>
+              <div class="project-links">
+                <a href="#"><i class="fab fa-github"></i> Code</a
+                ><a href="#">Live</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== EXPERIENCE / EDUCATION (TIMELINE) ========== -->
+      <section id="experience">
+        <div class="container">
+          <h2>Education & experience</h2>
+          <div class="timeline">
+            <div class="timeline-item">
+              <h3>B.Tech Computer Science</h3>
+              <div class="meta">Pune University · 2022 – 2026</div>
+              <p>
+                CGPA: 8.9/10. Coursework: DSA, OS, DBMS, Cloud Computing, Web
+                Dev. Led college tech team.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <h3>Full Stack Intern</h3>
+              <div class="meta">TechNova Solutions · Summer 2024</div>
+              <p>
+                Developed internal dashboard (React+Node), reduced report
+                generation time by 40%. Worked in agile team.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <h3>Open Source Contributor</h3>
+              <div class="meta">Hacktoberfest 2023, 2024</div>
+              <p>
+                Contributed to four repositories, fixed bugs and improved
+                documentation for beginner-friendly projects.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== RESUME (CENTERED CTA) ========== -->
+      <section id="resume">
+        <div class="container">
+          <div class="resume-card glass">
+            <h3>Ready to dive deeper?</h3>
+            <p style="margin-bottom: 10px">
+              Download my detailed resume (PDF) — includes achievements,
+              certifications, and full project list.
+            </p>
+            <a href="#" class="btn btn-download" download
+              ><i class="fas fa-download"></i> Download resume</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== CONTACT (FORM WITH SIMPLE VALIDATION) ========== -->
+      <section id="contact">
+        <div class="container">
+          <h2>Let’s connect</h2>
+          <div class="contact-info">
+            <div class="contact-card glass">
+              <i class="fas fa-envelope contact-icon"></i>
+              <h3>Email me directly</h3>
+              <p>
+                Feel free to reach out for collaborations or just a friendly
+                hello.
+              </p>
+              <a href="mailto:santhosh.g@example.com" class="contact-email"
+                >santhosh.g@example.com</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+      <div class="social-icons">
+        <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="mailto:aarav.sharma@example.com"
+          ><i class="fas fa-envelope"></i
+        ></a>
+      </div>
+      <p style="opacity: 0.6">
+        © 2026 Santhosh G. Built with minimalism & intent.
+      </p>
+    </footer>
+    <!-- Groq Chatbot -->
+    <div class="chatbot-button" id="chatbotButton">
+      <i class="fas fa-comment-dots"></i>
+    </div>
+    <div class="chatbot-window" id="chatbotWindow">
+      <div class="chatbot-header">
+        <span>Ask me anything</span>
+        <button id="closeChat"><i class="fas fa-times"></i></button>
+      </div>
+      <div class="chatbot-messages" id="chatbotMessages">
+        <div class="message bot">
+          <div class="bubble">
+            Hi! I'm a Groq‑powered assistant. Ask me about Santhosh's skills,
+            projects, or experience.
+          </div>
+        </div>
+      </div>
+      <div class="chatbot-input-area">
+        <input type="text" id="chatInput" placeholder="Type your message..." />
+        <button id="sendMessage"><i class="fas fa-paper-plane"></i></button>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        // ---------- MOBILE HAMBURGER ----------
+        const hamburger = document.getElementById("hamburger");
+        const navLinks = document.getElementById("navLinks");
+        hamburger.addEventListener("click", () => {
+          navLinks.classList.toggle("active");
+        });
+
+        // close mobile menu on link click
+        document.querySelectorAll(".nav-link").forEach((link) => {
+          link.addEventListener("click", () =>
+            navLinks.classList.remove("active")
+          );
+        });
+
+        // ---------- TYPING EFFECT (HERO) ----------
+        const typedSpan = document.getElementById("typed");
+        const phrases = [
+          "Aspiring full stack dev",
+          "Scalable systems enthusiast",
+        ];
+        let i = 0,
+          j = 0,
+          currentPhrase = [],
+          isDeleting = false;
+        function typeEffect() {
+          if (i < phrases.length) {
+            if (!isDeleting && j <= phrases[i].length) {
+              currentPhrase = phrases[i].slice(0, j++ + 1);
+              typedSpan.innerHTML = currentPhrase;
+            }
+            if (isDeleting && j <= phrases[i].length) {
+              currentPhrase = phrases[i].slice(0, j--);
+              typedSpan.innerHTML = currentPhrase;
+            }
+            if (j == phrases[i].length) {
+              isDeleting = true;
+              setTimeout(typeEffect, 1500);
+            } else if (j === 0) {
+              isDeleting = false;
+              i = (i + 1) % phrases.length;
+              setTimeout(typeEffect, 300);
+            } else setTimeout(typeEffect, isDeleting ? 60 : 150);
+          }
+        }
+        typeEffect();
+
+        // ---------- INTERSECTION OBSERVER (reveal sections + active nav) ----------
+        const sections = document.querySelectorAll("section");
+        const navItems = document.querySelectorAll(".nav-link");
+
+        const observerOptions = { threshold: 0.3, rootMargin: "0px" };
+
+        const sectionObserver = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            // reveal animation
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+            } else {
+              // optional: remove class if you want re-animate, but we keep visible once shown
+            }
+
+            // active link logic: find the section with greatest intersection ratio
+            let activeSectionId = "";
+            let maxRatio = 0;
+            sections.forEach((sec) => {
+              const ratio =
+                sec.getBoundingClientRect().top < window.innerHeight / 2 &&
+                sec.getBoundingClientRect().bottom > window.innerHeight / 2
+                  ? 1
+                  : 0; // quick hack: use center
+              if (ratio > maxRatio) {
+                maxRatio = ratio;
+                activeSectionId = sec.getAttribute("id");
+              }
+            });
+            // fallback to first if none
+            if (!activeSectionId && sections.length)
+              activeSectionId = sections[0].getAttribute("id");
+
+            navItems.forEach((link) => {
+              link.classList.remove("active");
+              if (link.getAttribute("href") === `#${activeSectionId}`) {
+                link.classList.add("active");
+              }
+            });
+          });
+        }, observerOptions);
+
+        sections.forEach((section) => sectionObserver.observe(section));
+
+        // additional active update on scroll (fine tune)
+        window.addEventListener("scroll", () => {
+          let current = "";
+          sections.forEach((sec) => {
+            const rect = sec.getBoundingClientRect();
+            if (rect.top <= 150 && rect.bottom >= 150) {
+              current = sec.getAttribute("id");
+            }
+          });
+          navItems.forEach((link) => {
+            link.classList.remove("active");
+            if (link.getAttribute("href") === `#${current}`) {
+              link.classList.add("active");
+            }
+          });
+        });
+
+        // smooth scroll for nav links (prevent default hash jump)
+        document.querySelectorAll(".nav-link").forEach((anchor) => {
+          anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            const targetId = this.getAttribute("href");
+            const targetEl = document.querySelector(targetId);
+            if (targetEl) {
+              targetEl.scrollIntoView({ behavior: "smooth" });
+            }
+          });
+        });
+      })();
+
+      // ---------- Groq Chatbot ----------
+      const chatbotButton = document.getElementById("chatbotButton");
+      const chatbotWindow = document.getElementById("chatbotWindow");
+      const closeChat = document.getElementById("closeChat");
+      const sendButton = document.getElementById("sendMessage");
+      const chatInput = document.getElementById("chatInput");
+      const messagesContainer = document.getElementById("chatbotMessages");
+
+      const GROQ_API_KEY =
+        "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"; // <-- REPLACE HERE
+      const GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions";
+
+      // Toggle chat window
+      chatbotButton.addEventListener("click", () => {
+        chatbotWindow.classList.toggle("open");
+      });
+      closeChat.addEventListener("click", () => {
+        chatbotWindow.classList.remove("open");
+      });
+
+      // Send message on button click or Enter key
+      sendButton.addEventListener("click", sendMessage);
+      chatInput.addEventListener("keypress", (e) => {
+        if (e.key === "Enter") sendMessage();
+      });
+
+      async function sendMessage() {
+        const userText = chatInput.value.trim();
+        if (!userText) return;
+
+        // Display user message
+        appendMessage(userText, "user");
+        chatInput.value = "";
+
+        // Show typing indicator (optional)
+        const typingId = showTypingIndicator();
+
+        try {
+          const response = await fetch(GROQ_API_URL, {
+            method: "POST",
+            headers: {
+              Authorization: `Bearer ${GROQ_API_KEY}`,
+              "Content-Type": "application/json",
+            },
+            body: JSON.stringify({
+              model: "llama-3.1-8b-instant",
+              messages: [
+                {
+                  role: "system",
+                  content:
+                    "You are a helpful assistant for Santhosh’s portfolio. Answer questions about his skills, projects, and experience concisely and professionally. If you don’t know, suggest contacting him directly.",
+                },
+                { role: "user", content: userText },
+              ],
+              temperature: 0.7,
+              max_tokens: 512,
+            }),
+          });
+
+          // Remove typing indicator
+          removeTypingIndicator(typingId);
+
+          if (!response.ok) {
+            const errorData = await response.json();
+            throw new Error(errorData.error?.message || "API error");
+          }
+
+          const data = await response.json();
+          const botReply = data.choices[0].message.content;
+          appendMessage(botReply, "bot");
+        } catch (error) {
+          removeTypingIndicator(typingId);
+          appendMessage(
+            "Sorry, I encountered an error. Please try again later.",
+            "bot"
+          );
+          console.error("Groq API error:", error);
+        }
+      }
+
+      function appendMessage(text, sender) {
+        const messageDiv = document.createElement("div");
+        messageDiv.classList.add("message", sender);
+        messageDiv.innerHTML = `<div class="bubble">${text.replace(
+          /\n/g,
+          "<br>"
+        )}</div>`;
+        messagesContainer.appendChild(messageDiv);
+        messagesContainer.scrollTop = messagesContainer.scrollHeight;
+      }
+
+      function showTypingIndicator() {
+        const id = "typing-" + Date.now();
+        const typingDiv = document.createElement("div");
+        typingDiv.classList.add("message", "bot");
+        typingDiv.id = id;
+        typingDiv.innerHTML = `<div class="bubble">...</div>`;
+        messagesContainer.appendChild(typingDiv);
+        messagesContainer.scrollTop = messagesContainer.scrollHeight;
+        return id;
+      }
+
+      function removeTypingIndicator(id) {
+        const el = document.getElementById(id);
+        if (el) el.remove();
+      }
+    </script>
+  </body>
+</html>
